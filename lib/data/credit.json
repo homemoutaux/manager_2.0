@@ -1,0 +1,18 @@
+[
+  {
+    "libelles": ["Predica", "prélèvement Predica", "prélèvement prédica"],
+    "cat1": "Crédit",
+    "cat2": "",
+    "cat3": "",
+    "cat4": "",
+    "type": "credit"
+  },
+  {
+    "libelles": ["PEE", "pee"],
+    "cat1": "Crédit",
+    "cat2": "",
+    "cat3": "",
+    "cat4": "",
+    "type": "credit"
+  }
+]

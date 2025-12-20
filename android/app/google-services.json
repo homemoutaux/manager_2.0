@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809936217646",
+    "project_id": "notes-agenda-budget",
+    "storage_bucket": "notes-agenda-budget.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809936217646:android:7109159856787515c2a1bf",
+        "android_client_info": {
+          "package_name": "com.noteagendabudget.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkj_S_UtKNVzPVniphEq__jXNbqZN_vvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

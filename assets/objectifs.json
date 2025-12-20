@@ -1,0 +1,13 @@
+{
+  "Abonnement": 100,
+  "Alimentation": 600,
+  "Assurance": 120,
+  "Auto": 250,
+  "Autres": 170,
+  "cotisation": 20,
+  "Energie": 150,
+  "Impôt": 850,
+  "Loisirs": 200,
+  "Maison": 120,
+  "Santé": 100
+}

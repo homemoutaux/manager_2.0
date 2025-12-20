@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "notesagenda-a61f4",
+    "nab": "notes-agenda-budget",
+    "src": "notesagenda-a61f4"
+  },
+  "targets": {},
+  "etags": {}
+}

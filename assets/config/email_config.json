@@ -1,0 +1,8 @@
+{
+  "smtp_server": "smtp.exemple.com",
+  "port": 587,
+  "use_ssl": false,
+  "username": "@",
+  "password": "",
+  "from_name": "NotesAgenda"
+}

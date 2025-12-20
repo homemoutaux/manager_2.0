@@ -1,0 +1,193 @@
+--- a/lib/main.dart
++++ b/lib/main.dart
+@@ -17,6 +17,7 @@
+ import 'screens/trash_screen.dart';
+ import 'screens/settings_screen.dart';
+ import 'screens/bloc_note_screen.dart';
++import 'screens/bloc_note_archive_screen.dart';
+ import 'screens/global_search_screen.dart';
+ import 'screens/maintenance_fix_screen.dart';
+ import 'screens/rubriques_list_page.dart';
+@@ -173,6 +174,7 @@
+         '/archives': (_) => const ArchivesScreen(),
+         '/trash': (_) => const TrashScreen(),
+         '/bloc_note': (_) => const BlocNoteScreen(),
++        '/bloc_note_archives': (_) => const BlocNoteArchivesScreen(),
+         '/budget': (_) => const BudgetHomeScreen(),
+         '/settings': (_) => const SettingsScreen(),
+ 
+
+--- a/lib/screens/bloc_note_screen.dart
++++ b/lib/screens/bloc_note_screen.dart
+@@ -8,6 +8,7 @@
+ import '../services/firestore_service.dart';
+ import '../widgets/na_app_bar.dart';
+ import 'colors_customization_screen.dart';
++import 'bloc_note_archive_screen.dart';
+ 
+ // TODO: adapte cet import si le nom de ton écran d'accueil est différent.
+ import 'home_screen.dart';
+@@ -181,6 +182,13 @@
+       },
+       child: Scaffold(
+         appBar: NAAppBar(
++          actions: [
++            IconButton(
++              tooltip: 'Archives bloc-note',
++              icon: const Icon(Icons.archive_outlined),
++              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const BlocNoteArchivesScreen())),
++            ),
++          ],
+           title: 'Bloc-Note',
+           backgroundColor: pageColor,
+           foregroundColor: textOnColor,
+
+--- a/lib/screens/bloc_note_archive_screen.dart
++++ b/lib/screens/bloc_note_archive_screen.dart
+@@ -7,6 +7,7 @@
+ 
+ import '../widgets/na_app_bar.dart';
+ import 'colors_customization_screen.dart';
++import 'archive_send_mail_extension.dart';
+ 
+ class BlocNoteArchivesScreen extends StatefulWidget {
+   const BlocNoteArchivesScreen({Key? key}) : super(key: key);
+@@ -136,6 +137,23 @@
+                           icon: const Icon(Icons.drive_file_move),
+                           tooltip: "Déplacer vers un dossier",
+                           onPressed: () => _openMoveDialogForArchive(doc),
++                        PopupMenuButton<String>(
++                          tooltip: 'Plus',
++                          itemBuilder: (_) => const [
++                            PopupMenuItem(value: 'send_mail', child: Text('Envoyer par mail')),
++                          ],
++                          onSelected: (v) async {
++                            if (v == 'send_mail') {
++                              await showDialog(
++                                context: context,
++                                builder: (_) => ArchiveSendMailDialog(
++                                  title: 'Note archivée',
++                                  content: content,
++                                ),
++                              );
++                            }
++                          },
++                        ),
+                         ),
+                         IconButton(
+                           icon: const Icon(Icons.visibility),
+
+--- a/lib/screens/rubriques_list_page.dart
++++ b/lib/screens/rubriques_list_page.dart
+@@ -9,6 +9,7 @@
+ import '../services/email_service.dart';
+ import '../widgets/na_app_bar.dart';
+ import '../widgets/entity_auth.dart';
++import '../widgets/protect_dialog.dart';
+ 
+ class RubriquesListPage extends StatefulWidget {
+   final String collectionName;
+@@ -361,7 +362,12 @@
+                           );
+                         },
+                         onMenuSelected: (value) async {
+-                          if (value == 'send_mail') {
++                          if (value == 'protect') {
++                              await showDialog(
++                                context: context,
++                                builder: (_) => ProtectDialog(entityKey: 'rub:${widget.collectionName}/$rubriqueId'),
++                              );
++                            } else if (value == 'send_mail') {
+                             await _sendRubriqueByEmail(
+                                 rubriqueId: rubriqueId, title: title);
+                           } else if (value == 'archive') {
+@@ -447,6 +453,7 @@
+                 icon: const Icon(Icons.more_vert, color: Colors.white),
+                 onSelected: onMenuSelected,
+                 itemBuilder: (_) => const [
++                  PopupMenuItem(value: 'protect', child: Text('Protéger…')),
+                   PopupMenuItem(value: 'send_mail', child: Text('Envoyer par mail')),
+                   PopupMenuItem(value: 'archive', child: Text('Archiver')),
+                   PopupMenuItem(value: 'delete', child: Text('Mettre à la corbeille')),
+
+--- a/lib/screens/settings_screen.dart
++++ b/lib/screens/settings_screen.dart
+@@ -1,5 +1,6 @@
+ import 'package:flutter/material.dart';
+ import 'package:shared_preferences/shared_preferences.dart';
++import '../services/security_settings_service.dart';
+ 
+ import 'budget/budget_settings_screen.dart';
+ 
+@@ -69,6 +70,11 @@
+       body: ListView(
+         padding: const EdgeInsets.all(16),
+         children: [
++          const SizedBox(height: 24),
++          const Divider(),
++          const Text('Pages protégées', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
++          const SizedBox(height: 8),
++          _RootPagesProtection(),
+           // --- Sécurité des paramètres
+           _sectionTitle('Sécurité'),
+           SwitchListTile(
+@@ -214,3 +220,59 @@
+     );
+   }
+ }
++
++class _RootPagesProtection extends StatefulWidget {
++  @override
++  State<_RootPagesProtection> createState() => _RootPagesProtectionState();
++}
++
++class _RootPagesProtectionState extends State<_RootPagesProtection> {
++  final List<String> _keys = const [
++    // Dossiers 1..10
++    '1','2','3','4','5','6','7','8','9','10',
++    // Pages
++    'agenda','priorities','tasks','bloc_note','bloc_note_archives','archives','trash','budget','search'
++  ];
++  Map<String,String> _methods = {};
++
++  @override
++  void initState() {
++    super.initState();
++    _load();
++  }
++
++  Future<void> _load() async {
++    final m = <String,String>{};
++    for (final k in _keys) {
++      m[k] = await SecuritySettingsService.getAuthMethod(k);
++    }
++    if (mounted) setState(() => _methods = m);
++  }
++
++  Future<void> _set(String key, String method) async {
++    await SecuritySettingsService.setAuthMethod(key, method);
++    await _load();
++  }
++
++  @override
++  Widget build(BuildContext context) {
++    return Column(
++      children: _keys.map((k) {
++        final method = _methods[k] ?? '';
++        return ListTile(
++          title: Text(k),
++          subtitle: Text(method.isEmpty ? 'Aucune' : (method == 'pin' ? 'PIN' : 'Biométrie')),
++          trailing: PopupMenuButton<String>(
++            onSelected: (m) => _set(k, m),
++            itemBuilder: (_) => const [
++              PopupMenuItem(value: '', child: Text('Aucune')),
++              PopupMenuItem(value: 'biometric', child: Text('Biométrie')),
++              PopupMenuItem(value: 'pin', child: Text('PIN')),
++            ],
++          ),
++        );
++      }).toList(),
++    );
++  }
++}
++

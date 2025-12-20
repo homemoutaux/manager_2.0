@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:columnCount="4"
+    android:rowCount="1"
+    android:background="@android:color/transparent"
+    android:padding="4dp">
+
+    <ImageButton
+        android:id="@+id/btn_micro"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:src="@drawable/ic_mic"
+        android:contentDescription="Micro"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:padding="8dp" />
+
+    <ImageButton
+        android:id="@+id/btn_tasks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:src="@drawable/ic_checklist"
+        android:contentDescription="Tâches"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:padding="8dp" />
+
+    <ImageButton
+        android:id="@+id/btn_agenda"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:src="@drawable/ic_event"
+        android:contentDescription="Agenda"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:padding="8dp" />
+
+    <ImageButton
+        android:id="@+id/btn_priorities"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:src="@drawable/ic_star"
+        android:contentDescription="Priorités"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:adjustViewBounds="true"
+        android:padding="8dp" />
+</GridLayout>

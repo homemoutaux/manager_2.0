@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "source": "csv_mod_clean.csv",
+    "generated_at": "2025-08-18T15:11:10.667196+00:00",
+    "strategy": "For each CAT 2, selected the most frequent (CAT 1, CAT 3, CAT 4) tuple across the CSV, then grouped CAT 2 under that CAT 1."
+  },
+  "categories": {
+    "Remb Plus": [
+      "AON",
+      "Cadeau Essilor",
+      "Cerdon",
+      "CPAM",
+      "Essilor",
+      "Fête Sensation",
+      "IKEA",
+      "Ikea",
+      "Intermarché",
+      "Leroy Merlin",
+      "Mercer",
+      "Orange",
+      "Outlet"
+    ],
+    "Dépenses Fixes": [
+      "Abonnement CA",
+      "abonnement CA",
+      "Abonnement Internet",
+      "Abonnement Tél",
+      "Assurance Auto",
+      "Assurance Maison",
+      "Assurance Tél",
+      "EDF",
+      "veolia"
+    ],
+    "Rétributions": [
+      "Actions",
+      "BNP",
+      "IMPOTS",
+      "PSC CL SUD",
+      "salaire",
+      "Société Générale",
+      "UPTEVIA"
+    ],
+    "Loisirs": [
+      "abonnement 1 fichier",
+      "Amazon",
+      "Boulanger",
+      "cadeau",
+      "DARTY",
+      "Livres",
+      "Loisirs",
+      "Molotov",
+      "Netflix",
+      "restau",
+      "Sorties / vacances",
+      "vêtement",
+      "winamax"
+    ],
+    "Divers": [
+      "Autres",
+      "Divers",
+      "divers",
+      "retrait"
+    ],
+    "Maison Brico": [
+      "Bricolage / jardin",
+      "bricolage / jardin",
+      "Equipement Maison"
+    ],
+    "Quotidien": [
+      "café",
+      "coiffeur",
+      "Courses",
+      "courses",
+      "Gasole",
+      "gasole",
+      "lavage auto",
+      "Papeterie",
+      "parking",
+      "pharmacie",
+      "PV auto",
+      "repas midi",
+      "révision auto"
+    ],
+    "Remb Moins": [
+      "Dentiste",
+      "Docteur",
+      "Grand Frais",
+      "Pharmacie",
+      "Quotidien"
+    ],
+    "Placement": [
+      "PEE",
+      "Prédica"
+    ],
+    "Virement": [
+      "Virement"
+    ],
+    "IMPOTS": [
+      "impôt revenu",
+      "taxe foncière",
+      "taxe habitation"
+    ]
+  },
+  "labels": {
+    "AON": [
+      "Remb Plus",
+      "AON",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Abonnement CA": [
+      "Dépenses Fixes",
+      "Abonnement CA",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "Abonnement Internet": [
+      "Dépenses Fixes",
+      "Abonnement Internet",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "Abonnement Tél": [
+      "Dépenses Fixes",
+      "Abonnement Tél",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "Actions": [
+      "Rétributions",
+      "Actions",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "Amazon": [
+      "Loisirs",
+      "Amazon",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "Assurance Auto": [
+      "Dépenses Fixes",
+      "Assurance Auto",
+      "Assurance",
+      "Assurance"
+    ],
+    "Assurance Maison": [
+      "Dépenses Fixes",
+      "Assurance Maison",
+      "Assurance",
+      "Assurance"
+    ],
+    "Assurance Tél": [
+      "Dépenses Fixes",
+      "Assurance Tél",
+      "Assurance",
+      "Assurance"
+    ],
+    "Autres": [
+      "Divers",
+      "Autres",
+      "Divers",
+      "Divers"
+    ],
+    "BNP": [
+      "Rétributions",
+      "BNP",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "Boulanger": [
+      "Loisirs",
+      "Boulanger",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "Bricolage / jardin": [
+      "Maison Brico",
+      "Bricolage / jardin",
+      "Bricolage / Jardin / Maison",
+      "Maison"
+    ],
+    "CPAM": [
+      "Remb Plus",
+      "CPAM",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Cadeau Essilor": [
+      "Remb Plus",
+      "Cadeau Essilor",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Cerdon": [
+      "Remb Plus",
+      "Cerdon",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Courses": [
+      "Quotidien",
+      "Courses",
+      "Alimentation",
+      "Alimentation"
+    ],
+    "DARTY": [
+      "Loisirs",
+      "DARTY",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "Dentiste": [
+      "Remb Moins",
+      "Dentiste",
+      "Remb Moins",
+      "Remb Moins"
+    ],
+    "Divers": [
+      "Divers",
+      "Divers",
+      "Divers",
+      "Divers"
+    ],
+    "Docteur": [
+      "Remb Moins",
+      "Docteur",
+      "Remb Moins",
+      "Remb Moins"
+    ],
+    "EDF": [
+      "Dépenses Fixes",
+      "EDF",
+      "Energie",
+      "Energie"
+    ],
+    "Equipement Maison": [
+      "Maison Brico",
+      "Equipement Maison",
+      "Bricolage / Jardin / Maison",
+      "Maison"
+    ],
+    "Essilor": [
+      "Remb Plus",
+      "Essilor",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Fête Sensation": [
+      "Remb Plus",
+      "Fête Sensation",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Gasole": [
+      "Quotidien",
+      "Gasole",
+      "Auto",
+      "Auto"
+    ],
+    "Grand Frais": [
+      "Remb Moins",
+      "Grand Frais",
+      "Remb Moins",
+      "Remb Moins"
+    ],
+    "IKEA": [
+      "Remb Plus",
+      "IKEA",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "IMPOTS": [
+      "Rétributions",
+      "IMPOTS",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "Ikea": [
+      "Remb Plus",
+      "Ikea",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Intermarché": [
+      "Remb Plus",
+      "Intermarché",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Leroy Merlin": [
+      "Remb Plus",
+      "Leroy Merlin",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Livres": [
+      "Loisirs",
+      "Livres",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "Loisirs": [
+      "Loisirs",
+      "Loisirs",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "Mercer": [
+      "Remb Plus",
+      "Mercer",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Molotov": [
+      "Loisirs",
+      "Molotov",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "Netflix": [
+      "Loisirs",
+      "Netflix",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "Orange": [
+      "Remb Plus",
+      "Orange",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "Outlet": [
+      "Remb Plus",
+      "Outlet",
+      "Remb Plus",
+      "Remb Plus"
+    ],
+    "PEE": [
+      "Placement",
+      "PEE",
+      "Placement",
+      "Placement"
+    ],
+    "PSC CL SUD": [
+      "Rétributions",
+      "PSC CL SUD",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "PV auto": [
+      "Quotidien",
+      "PV auto",
+      "Auto",
+      "Assurance"
+    ],
+    "Papeterie": [
+      "Quotidien",
+      "Papeterie",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "Pharmacie": [
+      "Remb Moins",
+      "Pharmacie",
+      "Remb Moins",
+      "Remb Moins"
+    ],
+    "Prédica": [
+      "Placement",
+      "Prédica",
+      "Placement",
+      "Placement"
+    ],
+    "Quotidien": [
+      "Remb Moins",
+      "Quotidien",
+      "Remb Moins",
+      "Remb Moins"
+    ],
+    "Société Générale": [
+      "Rétributions",
+      "Société Générale",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "Sorties / vacances": [
+      "Loisirs",
+      "Sorties / vacances",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "UPTEVIA": [
+      "Rétributions",
+      "UPTEVIA",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "Virement": [
+      "Virement",
+      "Virement",
+      "Virement",
+      "Virement"
+    ],
+    "abonnement 1 fichier": [
+      "Loisirs",
+      "abonnement 1 fichier",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "abonnement CA": [
+      "Dépenses Fixes",
+      "abonnement CA",
+      "Abonnement",
+      "Abonnement"
+    ],
+    "bricolage / jardin": [
+      "Maison Brico",
+      "bricolage / jardin",
+      "Bricolage / Jardin / Maison",
+      "Maison"
+    ],
+    "cadeau": [
+      "Loisirs",
+      "cadeau",
+      "Cadeau",
+      "Loisirs"
+    ],
+    "café": [
+      "Quotidien",
+      "café",
+      "Alimentation",
+      "Alimentation"
+    ],
+    "coiffeur": [
+      "Quotidien",
+      "coiffeur",
+      "Habillement / Coiffeur",
+      "Loisirs"
+    ],
+    "courses": [
+      "Quotidien",
+      "courses",
+      "Alimentation",
+      "Alimentation"
+    ],
+    "divers": [
+      "Divers",
+      "divers",
+      "Divers",
+      "Divers"
+    ],
+    "gasole": [
+      "Quotidien",
+      "gasole",
+      "Auto",
+      "Auto"
+    ],
+    "impôt revenu": [
+      "IMPOTS",
+      "impôt revenu",
+      "Impôt",
+      "Impôt"
+    ],
+    "lavage auto": [
+      "Quotidien",
+      "lavage auto",
+      "Auto",
+      "Auto"
+    ],
+    "parking": [
+      "Quotidien",
+      "parking",
+      "Auto",
+      "Assurance"
+    ],
+    "pharmacie": [
+      "Quotidien",
+      "pharmacie",
+      "Soins",
+      "Santé"
+    ],
+    "repas midi": [
+      "Quotidien",
+      "repas midi",
+      "Alimentation",
+      "Alimentation"
+    ],
+    "restau": [
+      "Loisirs",
+      "restau",
+      "Loisirs",
+      "Loisirs"
+    ],
+    "retrait": [
+      "Divers",
+      "retrait",
+      "Divers",
+      "Divers"
+    ],
+    "révision auto": [
+      "Quotidien",
+      "révision auto",
+      "Auto",
+      "Auto"
+    ],
+    "salaire": [
+      "Rétributions",
+      "salaire",
+      "Rétributions",
+      "Rétributions"
+    ],
+    "taxe foncière": [
+      "IMPOTS",
+      "taxe foncière",
+      "Impôt",
+      "Impôt"
+    ],
+    "taxe habitation": [
+      "IMPOTS",
+      "taxe habitation",
+      "Impôt",
+      "Impôt"
+    ],
+    "veolia": [
+      "Dépenses Fixes",
+      "veolia",
+      "Energie",
+      "Energie"
+    ],
+    "vêtement": [
+      "Loisirs",
+      "vêtement",
+      "Habillement / Coiffeur",
+      "Loisirs"
+    ],
+    "winamax": [
+      "Loisirs",
+      "winamax",
+      "Loisirs",
+      "Loisirs"
+    ]
+  }
+}

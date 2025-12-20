@@ -1,0 +1,18 @@
+[
+  {
+    "categorie":"Conflits & collaboration",
+    "sous_categorie":"Conflit interpersonnel",
+    "scenario":"Conflit entre collègues",
+    "description_breve":"Désaccord impactant la coopération.",
+    "posture_detaillee":"Rester neutre, calme, centré sur les faits et la sécurité.",
+    "risques_detaillees":"Tension, harcèlement, perte de cohésion, climat dégradé.",
+    "escalade_detaillee":"1) Stopper 2) Séparer 3) Écouter 4) Tracer 5) Informer RH.",
+    "script_entretien_recadrage":"1. Ouverture 2. Faits 3. Impacts 4. Attentes 5. Plan 6. Suivi.",
+    "checklist_preuves":"Date\/heure, témoins, propos, impacts, actions.",
+    "messages_types":"« Stop, on s’arrête là. Ce n’est ni le lieu ni le moment. »",
+    "declencheurs_rh":"Menaces physiques, insultes, harcèlement présumé.",
+    "plan_suivi_detaille":"T+0 tracer, T+3 entretien, T+15 suivi, T+30 bilan.",
+    "fiche_action_operatoire":"STOP → CADRE → TRACE → ÉCOUTE → PLAN → SUIVI.",
+    "note_template_markdown":"# Note d'incident – Conflit entre collègues\\n## Situation\\nDésaccord impactant la coopération."
+  }
+]

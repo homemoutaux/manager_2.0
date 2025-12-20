@@ -1,0 +1,19 @@
+{
+  "2025-07": {
+    "Alimentation": 527.30,
+    "Assurance": 98.50,
+    "Loisirs": 164.90,
+    "Impôt": 0,
+    "Maison": 43.00,
+    "Santé": 52.00,
+    "Energie": 123.90,
+    "Auto": 88.20,
+    "Abonnement": 55.00,
+    "Virement": 0,
+    "Autres": 34.90
+  },
+  "2025-06": {
+    "Alimentation": 601.70,
+    "Loisirs": 211.00
+  }
+}

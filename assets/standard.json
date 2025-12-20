@@ -1,0 +1,242 @@
+[
+  {
+    "libelles": ["1 fichier", "on fichier"],
+    "cat1": "Loisirs",
+    "cat2": "Abonnement",
+    "cat3": "Abonnement",
+    "cat4": "Abonnement",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Abonnement CA", "COMPTE SERVICE INITIAL", "Incident CA", "Frais de droits de garde titres", "Cotisation CA", "Cotisation carte"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Abonnement",
+    "cat3": "Abonnement",
+    "cat4": "Abonnement",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Abonnement Internet", "Orange", "Orange Internet", "Internet"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Abonnement",
+    "cat3": "Abonnement",
+    "cat4": "Abonnement",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Abonnement Tél", "Bouygues Telecom", "SFR", "Prélèvement SFR"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Abonnement",
+    "cat3": "Abonnement",
+    "cat4": "Abonnement",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Amazon", "Amazon Prime", "AMAZON PAYMENTS"],
+    "cat1": "Loisirs",
+    "cat2": "Loisirs",
+    "cat3": "Loisirs",
+    "cat4": "Loisirs",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Assurance Auto", "ACM IARD SA"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Assurance",
+    "cat3": "Assurance",
+    "cat4": "Assurance",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Assurance Maison", "ACM IARD SA"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Assurance",
+    "cat3": "Assurance",
+    "cat4": "Assurance",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Assurance Tél", "SPB"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Assurance",
+    "cat3": "Assurance",
+    "cat4": "Assurance",
+    "type": "standard"
+  },
+  {
+    "libelles": ["cadeau"],
+    "cat1": "Loisirs",
+    "cat2": "Cadeau",
+    "cat3": "Loisirs",
+    "cat4": "Loisirs",
+    "type": "standard"
+  },
+  {
+    "libelles": ["café", "Nespresso"],
+    "cat1": "Quotidien",
+    "cat2": "Alimentation",
+    "cat3": "Alimentation",
+    "cat4": "Alimentation",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Cerdon"],
+    "cat1": "Autres",
+    "cat2": "Alimentation",
+    "cat3": "Alimentation",
+    "cat4": "Alimentation",
+    "type": "standard"
+  },
+  {
+    "libelles": ["coiffeur", "Di Nola"],
+    "cat1": "Quotidien",
+    "cat2": "Habillement - Coiffeur",
+    "cat3": "Loisirs",
+    "cat4": "Loisirs",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Courses", "Actions courses", "Intermarché", "Intermarché courses", "boulangerie", "Marie Blachère"],
+    "cat1": "Quotidien",
+    "cat2": "Alimentation",
+    "cat3": "Alimentation",
+    "cat4": "Alimentation",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Docteur"],
+    "cat1": "Quotidien",
+    "cat2": "Soins",
+    "cat3": "Santé",
+    "cat4": "Santé",
+    "type": "standard"
+  },
+  {
+    "libelles": ["EDF", "virement EDF"],
+    "cat1": "Dépenses Fixes",
+    "cat2": "Energie",
+    "cat3": "Energie",
+    "cat4": "Energie",
+    "type": "standard"
+  },
+  {
+    "libelles": ["Equipement Maison", "IKEA", "Brico Depot", "Castorama", "Lidl", "Action", "Leroy Merlin", "Auchan", "Amazon", "B&M", "Centrakor", "But"],
+    "cat1": "Maison Brico",
+    "cat2": "Bricolage - Jardin - Maison",
+    "cat3": "Maison",
+    "cat4": "Maison",
+    "type": "standard"
+  },
+  {
+    "libelle": "TCL",
+    "quoi1": "Loisirs",
+    "quoi2": "TCL",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Devred",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Primark",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Garcia",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Galerie Lafayette",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "La halle",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Village Outlet",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Gemo",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Nike",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Intersport",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Celio",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "New Balance",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Villefontaine",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Besson",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "C&A",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  },
+  {
+    "libelle": "Decathlon",
+    "quoi1": "Loisirs",
+    "quoi2": "Habillement-Coiffeur",
+    "quoi3": "Loisirs",
+    "quoi4": "Loisirs"
+  }
+]
